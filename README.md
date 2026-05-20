@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**niveditha26-rs/niveditha26-rs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## I'm Niveditha R S
 
-Here are some ideas to get you started:
+🎓 Diploma in Computer Engineering Student  
+💻 Passionate about Web Development and UI Design  
+🌱 Currently learning React.js and Tailwind CSS  
+🚀 Interested in building modern and responsive websites  
+✨ Love creating clean and user-friendly interfaces  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- HTML
+- CSS
+- Tailwind CSS
+- JavaScript
+- React.js
+- Python
+- SQL
+
+## Projects
+🔹 StyleSync – A modern fashion and outfit management web application.
+
+## Goals
+- Improve frontend development skills
+- Build creative web applications
+- Learn new technologies and frameworks
+
+## Contact
+📧 nivedithars@example.com
+
+Thanks for visiting my profile 😊
